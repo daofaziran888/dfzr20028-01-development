@@ -253,3 +253,53 @@ h2 {
 }
 .status-legend { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 10px; font-size: 12px; color: var(--muted); }
 .legend-item { background: #eef2f7; border-radius: 999px; padding: 2px 10px; }
+
+/* ===== 药后复查本 ===== */
+.recheck-page { max-width: 1080px; }
+.rc-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+.rc-card-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+.rc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 8px 16px; margin: 0; }
+.rc-grid dt { font-size: 12px; color: var(--muted); }
+.rc-grid dd { margin: 2px 0 0; font-size: 14px; }
+.rc-lesion { grid-column: 1 / -1; }
+.rc-buckets { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.rc-bucket { border: 1px solid var(--border); border-radius: 10px; padding: 12px; background: #fbfdfb; min-width: 0; }
+.rc-bucket h3 { font-size: 14px; margin: 0 0 8px; }
+.bucket-judged { border-top: 4px solid #2f7d4f; }
+.bucket-pending { border-top: 4px solid #b7791f; }
+.bucket-disposition { border-top: 4px solid #3563a6; }
+.rc-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.rc-list li { font-size: 13px; display: flex; flex-direction: column; gap: 4px; }
+.rc-line { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.rc-muted { color: var(--muted); font-size: 12px; }
+.rc-empty { color: var(--muted); font-size: 13px; margin: 0; }
+.rc-reason { margin: 0; font-size: 12px; color: #8a5a17; }
+.rc-orphan { color: #b42318; font-size: 12px; }
+.rc-chip {
+  display: inline-block; padding: 2px 10px; border-radius: 999px;
+  font-size: 12px; background: #e6ede7; color: #344e40; white-space: nowrap;
+}
+.chip-judged { background: #d8ecdd; color: #23633c; }
+.chip-hold { background: #f6e7c8; color: #8a5a17; }
+.chip-deny { background: #f6d7d3; color: #9b2c20; }
+.chip-warn { background: #fde9c8; color: #92600f; }
+.chip-closed { background: #dfe6ef; color: #34506e; }
+.chip-open { background: #d8ecdd; color: #23633c; }
+.chip-shift { background: #e3eae5; color: #2c4a3a; }
+.rc-inline-btn { font-size: 12px; min-height: auto; padding: 0 4px; }
+.rc-form { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--border); }
+.rc-form h3 { flex-basis: 100%; font-size: 14px; margin: 0; }
+.rc-form label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: var(--muted); }
+.rc-form select, .rc-form input { padding: 8px; border: 1px solid #9eafa4; border-radius: 6px; font: inherit; min-width: 150px; }
+.rc-closed { background: #f7f9f8; }
+.rc-drill-order { border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; margin-bottom: 10px; display: flex; flex-direction: column; gap: 6px; }
+@media (max-width: 860px) {
+  .rc-buckets { grid-template-columns: 1fr; }
+  .rc-form label, .rc-form select, .rc-form input { flex: 1 1 100%; min-width: 0; width: 100%; }
+}
